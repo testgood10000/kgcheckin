@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   # push:
   schedule:
-    - cron: '20 18 * * *'
+    - cron: '21 22 * * *'
 permissions:
   contents: read
 jobs:
